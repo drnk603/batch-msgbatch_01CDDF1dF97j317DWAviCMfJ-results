@@ -154,8 +154,8 @@
       const href = link.getAttribute('href');
       if (!href) return;
       
-      const normalized = href.replace(/^/+|/$/g, '').replace('index.html', '');
-      const currentPath = path.replace(/^/+|/$/g, '').replace('index.html', '');
+      const normalized = href.replace(/^\/+|\/$/g, '').replace('index.html', '');
+      const currentPath = path.replace(/^\/+|\/$/g, '').replace('index.html', '');
       
       if (normalized === currentPath || (currentPath === '' && (normalized === '' || normalized === '/'))) {
         link.classList.add('active');
